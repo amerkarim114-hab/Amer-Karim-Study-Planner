@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amer-karim-study-planner.vercel.app/sitemap.xml
